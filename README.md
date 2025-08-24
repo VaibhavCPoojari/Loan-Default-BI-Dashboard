@@ -50,7 +50,7 @@ The goal is to understand **who is more likely to default**, based on key socio-
 ---
 
 ## 🚀 How to Use
-1. Download the Power BI `.pbix` file (if provided).
+1. Download the Power BI `.pbix` file.
 2. Open in **Power BI Desktop**.
 3. Explore interactive dashboards by applying filters such as:
    - Year
